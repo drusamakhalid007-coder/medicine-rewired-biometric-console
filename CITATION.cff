@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: Finger photoplethysmography with a ghost-mold hemoglobin calculation
+message: If you use this record, cite the Zenodo snapshot of the tagged commit.
+type: software
+authors:
+  - family-names: Usama
+abstract: >-
+  Firmware and host calculations for a MAX30102 finger pulse and a separate
+  green analog module on an ESP32-S3. Pulse derivatives and a ghost-mold
+  hemoglobin search run on measured samples. A result the window cannot
+  support is left blank. The recordings do not pin a blood hemoglobin.
+keywords:
+  - photoplethysmography
+  - hemoglobin
+  - MAX30102
+  - ESP32-S3
